@@ -1,1 +1,8 @@
-{"versionCode": 6, "versionName": "1.1.3", "apkUrl": "https://raw.githubusercontent.com/restodar33/og-releases/main/customer/og-customer-1.1.3-6.apk", "sha256": "18ebc02892189a7bf7fb915c5b8f66932b599e7d52c1a8971a6be70e5097aadf", "notes": ""}
+{
+  "note": "Patches 63-66 target release 1.1.2+5. A fresh install must use the 1.1.2+5 APK to receive them: https://raw.githubusercontent.com/restodar33/og-releases/a8dc26f/customer/og-customer-1.1.2-5.apk . The 1.1.3+6 APK described below is NOT the patch base: installing it receives none of the current patches.",
+  "versionCode": 6,
+  "versionName": "1.1.3",
+  "apkUrl": "https://raw.githubusercontent.com/restodar33/og-releases/main/customer/og-customer-1.1.3-6.apk",
+  "sha256": "18ebc02892189a7bf7fb915c5b8f66932b599e7d52c1a8971a6be70e5097aadf",
+  "notes": ""
+}
